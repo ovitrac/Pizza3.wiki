@@ -1,5 +1,6 @@
 ---
-### 🍕 Pizza3 Documentation  
+
+## 🍕 Pizza3 Documentation  
 **Version:** `v0.99` | **Maintainer:** [INRAE\olivier.vitrac](mailto:olivier.vitrac@agroparistech.fr)  
 
 💡 For more examples, visit the [GitHub Pages Documentation](https://ovitrac.github.io/Pizza3/).  
@@ -9,4 +10,6 @@
 - [LAMMPS-GUI](https://github.com/lammps/lammps/releases)  
 - [LAMMPS Official Documentation](https://docs.lammps.org/) 
 
-🌟 If you find Pizza3 useful, consider starring the repository!  
+🌟 If you find Pizza3 useful, consider starring the repository!
+
+---
