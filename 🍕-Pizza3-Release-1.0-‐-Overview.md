@@ -1,5 +1,3 @@
-# 🍕 Pizza3 Release 1.0 - Overview
-
 Welcome to the **Pizza3 Release 1.0** overview! This release marks a significant milestone, introducing a suite of new functionalities and enhancements that elevate your simulation workflows. Explore the scope, features, and detailed examples that make Pizza3 1.0 a powerful tool for your projects.
 
 ---
