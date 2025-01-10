@@ -21,9 +21,12 @@ Welcome to the **Pizza3 Release 1.0** overview! This release marks a significant
 📚 **[Online Documentation](https://ovitrac.github.io/Pizza3/)**  
 🔖 **[Release Page](https://github.com/ovitrac/Pizza3/releases)**
 
-📁 **Documentation & Release Pages:** Automatically updated in 📁 [`docs/`](https://github.com/ovitrac/Pizza3/tree/main/docs/) with the tools available in 📁 [`utils/`](https://github.com/ovitrac/Pizza3/tree/main/utils/).  
-📁 **Core Library Examples:** Located in 📁 [`pizza/`](https://github.com/ovitrac/Pizza3/tree/main/pizza/) and reported automatically in 📖 [Usage Examples](https://ovitrac.github.io/Pizza3/class_examples.html). 
+📁 **Documentation & Release Pages:** Automatically updated in 📁 [`docs/`](https://github.com/ovitrac/Pizza3/tree/main/docs/) with the tools available in 📁 [`utils/`](https://github.com/ovitrac/Pizza3/tree/main/utils/).
+
+📁 **Core Library Examples:** Located in 📁 [`pizza/`](https://github.com/ovitrac/Pizza3/tree/main/pizza/) and reported automatically in 📖 [Usage Examples](https://ovitrac.github.io/Pizza3/class_examples.html).
+
 📁 **Post Tools Examples:** Located in 📁 [`post/`](https://github.com/ovitrac/Pizza3/tree/main/post/).
+
 📁 **DSCRIPT examples** Located in 📁 [`pizza.dscript.examples/`](https://github.com/ovitrac/Pizza3/tree/main/pizza.dscript.examples).
 
 </details>
