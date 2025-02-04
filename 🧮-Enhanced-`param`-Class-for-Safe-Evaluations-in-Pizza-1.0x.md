@@ -1,5 +1,7 @@
 # Enhanced `param` Class for Safe 🧮 Mathematical Expressions in Pizza 1.0x
 
+> *read also the updated Wiki page: [Mathematical Notations and Capabilities](https://github.com/ovitrac/Pizza3/wiki/%E2%99%BE%EF%B8%8FMathematical-Notations-and-Capabilities-in-%60param()%60) in `param()`:*
+
 The `param` class within the `pizza.private.mstruct` module has been significantly extended to manage complex mathematical expressions securely. This enhancement allows for the evaluation of expressions both within and outside `${...}` placeholders without relying on Python's `eval` function, thereby mitigating potential security risks. The solution employs a `param.safe_fstring()` method to safely evaluate expressions, ensuring that mathematical computations are handled efficiently and securely.
 
 ## Table of Contents
